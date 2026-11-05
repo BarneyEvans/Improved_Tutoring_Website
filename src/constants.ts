@@ -113,7 +113,7 @@ export const EXPERIENCE: ExperienceJob[] = [
         title: "Tutor",
         company: "MyTutor",
         period: "Dec 2023 - Present",
-        details: ["115+ lessons delivered", "5★ rating average", "Schools Programme approved"]
+        details: ["215+ lessons delivered", "5★ rating average", "Schools Programme approved"]
     },
     {
         title: "Engineering Tutor",
